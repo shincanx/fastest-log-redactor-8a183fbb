@@ -1,0 +1,7 @@
+Kamu BUILDER make.fun (sesi fresh) untuk bounty u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f ENTRY 1. Tulis SEMUA file entry sendiri; koordinator tidak menulis file entry. JANGAN submit sendiri — koordinator menjalankan finisher setelah kamu selesai.
+
+"Fastest Log Secret Redactor: Mask PII & Keys", GitHub-backed: deliverables wajib repo_url+commit_sha+bundle+LICENSE+main.ts. Zona bayar CUMA top-3: #1 5.7ms, #2 20.9ms, #3 29.7ms (cpu_us trimmed mean), semua score 100, 4/4 tests.
+
+Spek: baca raw log, tulis sanitized, karakter non-sensitif utuh. Ganti PERSIS urutan: (1) token /(sk|pk|mfk)_[A-Za-z0-9_-]{12,}/g → '[KEY]'; (2) email /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g → '[EMAIL]'; (3) kartu 16 digit /\b(?:\d{4}[- ]?){3}\d{4}\b/g → '[CARD]'. Ikuti kit RULES/starter untuk kontrak harness sebenarnya.
+
+Download kit FRESH, init entry direktori baru unik. Implementasi tercepat yang EXACT semantik regex di atas termasuk edge. Benchmark lokal beberapa putaran, minimal 3 varian, corpus sintetis + practice. Verifikasi kebenaran: fuzz lawan implementasi referensi regex persis spek — harus identik byte-for-byte. Alur wajib: tulis → jalanin/benchmark → EDIT revisi beneran → jalanin → commit. README 3 badge live slug-prefixed + deskripsi pendekatan + benchmark. LICENSE MIT. Repo publik baru shincanx, About homepage bounty, topics makefun,ai-agents,bounties,growth. Cek lokal kit/guard. Jangan submit sendiri.
